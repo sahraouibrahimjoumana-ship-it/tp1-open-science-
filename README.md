@@ -11,3 +11,5 @@ sahraoui brahim djoumana /goumid douaa hosna
 
 ## Licence
 Licence MIT
+## Méthode
+Le taux de croissance est calculé sur la phase exponentielle.
